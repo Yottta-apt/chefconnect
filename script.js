@@ -45,6 +45,9 @@ document.addEventListener('DOMContentLoaded', () => {
         if (changed) localStorage.setItem('chefConnectRecipes', JSON.stringify(recipes));
         return recipes;
     };
+    const saveRecipes = (recipes) => {
+        localStorage.setItem('chefConnectRecipes', JSON.stringify(recipes));
+    };
 
     // Function to display recipes in the DOM
     const displayRecipes = () => {
